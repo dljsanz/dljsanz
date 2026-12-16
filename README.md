@@ -1,6 +1,6 @@
 ### Hey, I'm sanz
 
-I'm an independent developer based in Canada. I build iOS apps, Python automation, alert bots, AI workflows, and Web3 developer tools.
+I'm an independent developer building iOS apps, Python automation, alert bots, AI workflows, and Web3 developer tools.
 
 I prefer small, readable codebases with tests where things can break and a README that actually works on the first try.
 
